@@ -1,0 +1,289 @@
+*
+{
+margin:0;
+padding:0;
+box-sizing: border-box;
+}
+
+.logo
+{
+  color:white;
+  padding-left:5px;
+  font-weight:900;
+  font-size:15px;
+  font-family: "Roboto", sans-serif;
+}
+
+.fa-solid
+{
+color: white;
+font-size:20px;
+}
+
+
+li
+{
+  display:inline-block;
+  list-style-type:none;
+  
+}
+
+li a
+{
+  color: white;
+  padding-right:5px;
+  font-family: "Roboto", sans-serif;
+  background-color:#ad1313;
+  padding:5px;
+  margin-right:5px;
+  border-radius:10px;
+}
+
+li a:hover 
+{
+ background-color:black;
+ 
+}
+
+header
+{
+display:flex;
+flex-direction:row;
+direction:none;
+background-color:#ad1313;
+height:70px;
+display:flex;
+align-items:center;
+justify-content: space-between;
+}
+
+body
+{
+
+  background-color: #fafafa;
+
+}
+
+#hero
+{
+color:#ad1313;
+}
+
+h1
+{
+padding-top:50px;
+padding-left:10px;
+color:#ad1313;
+font-size:30px;
+font-family:Georgia;
+font-weight:600;
+}
+
+.scoop
+{
+  color:#ad1313;
+  padding-left:15px;
+  font-style:italic;
+}
+
+
+.buton-
+{
+  height:40px;
+  color:white;
+  background-color:#ad1313;
+  padding-right:20px;
+  padding-left:20px;
+  border-radius:10px;
+  margin-left:20px;
+  margin-top:5px;
+  border:none;
+}
+
+.img11
+{
+height:700px;
+margin-top:20px;
+margin-right:0px;
+display:block;
+width:100%;
+max-width:400%;
+}
+
+h3
+{
+color:white;
+font-size:15px;
+text-align:center;
+padding-bottom:15px;
+padding-top: 20px;
+font-style: normal;
+font-family:Roboto;
+}
+
+
+h5
+{
+font-style: normal;
+font-family:Roboto;
+}
+
+
+p
+{
+color:white;
+font-size:15px;
+font-family: "Roboto", sans-serif;
+font-style:normal;
+background-image:cover;
+}
+
+.para-bg
+{
+  background-color:#ad1313;
+  background-color:cover;
+  height:400px;
+  margin-top:0px;
+  padding-top:50px;
+  padding-bottom:0;
+  padding-left:10px;
+  
+}
+
+h2
+{
+  color:white;
+  font-family: "Roboto", sans-serif;
+  margin-top:40px;
+  text-align:center;
+  height:50px;
+  background-color:#ad1313;
+  padding-top:10px;
+  width:100%;
+  max-width: 200px;
+}
+
+img
+{
+  height:200px;
+  position:center;
+  
+}
+
+.product1 
+{
+    background: pink;
+    padding: 15px;
+    border-radius: 15px;
+    width: 200px;
+    text-align: center;
+    box-shadow: 0 5px 15px;
+}
+
+h2
+{
+  color:white;
+}
+
+marquee
+{
+padding-left:5px;
+color:#ad1313;
+font-size:20px;
+.archivo-black-regular {
+  font-family:"sans-serif";
+  font-weight: 300;
+  font-style: normal;
+}
+
+}
+
+.tada-btn {
+  padding:5px 15px;
+  font-style: normal;
+  font-family:Roboto;
+  height:30px;
+  font-size: 15px;
+  margin-top:5px;
+  background-color:#ad1313;
+  color: white;
+  border: none;
+  border-radius:20px;
+  cursor: pointer;
+}
+
+/* Animation class */
+.tada {
+  animation: tada 0.8s;
+}
+
+@keyframes tada {
+  0% { transform: scale(1); }
+  10%, 20% { transform: scale(0.9) rotate(-3deg); }
+  30%, 50%, 70%, 90% { transform: scale(1.1) rotate(3deg); }
+  40%, 60%, 80% { transform: scale(1.1) rotate(-3deg); }
+  100% { transform: scale(1) rotate(0); }
+}
+
+
+
+.products
+{
+  background-color:white;
+  padding-top:50px;
+  padding-bottom:5px;
+}
+
+footer
+{
+  height:90px;
+  background-color:#ad1313;
+  
+}
+
+.fa-whatsapp
+{
+  color:white;
+  background-color:green;
+  font-size:20px;
+  margin-top:5px;
+  height:20px;
+}
+
+.fa-facebook-f
+{
+  color:white;
+  background-color:blue;
+  font-size:20px;
+  margin-top:5px;
+  height:20px;
+}
+
+
+.fa-twitter
+{
+  color:white;
+  background-color:skyblue;
+  font-size:20px;
+  margin-top:5px;
+  height:20px;
+}
+
+
+
+
+.footer
+{
+  padding-top:7px;
+  padding-bottom:5px;
+}
+
+
+
+
+@media (max-width: 600px) {
+    .hero .delivery {
+        flex-direction: column;
+        text-align: center;
+    }
+  }
